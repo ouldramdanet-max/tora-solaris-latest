@@ -1,0 +1,29 @@
+{
+  "schema": "TORA_V359_PROPOSED_PLANTS_V1",
+  "records": [
+    {
+      "plantKey": "pc-tab-01",
+      "label": "Tabainet — Centrale 01",
+      "site": "Tabainet",
+      "brand": "À confirmer",
+      "active": false,
+      "source": "V359 · configuration proposée, vérification terrain requise"
+    },
+    {
+      "plantKey": "pc-tab-02",
+      "label": "Tabainet — Centrale 02",
+      "site": "Tabainet",
+      "brand": "À confirmer",
+      "active": false,
+      "source": "V359 · configuration proposée, vérification terrain requise"
+    },
+    {
+      "plantKey": "pc-rou-01",
+      "label": "Rouiba — Centrale 01",
+      "site": "Rouiba",
+      "brand": "À confirmer",
+      "active": false,
+      "source": "V359 · configuration proposée, vérification terrain requise"
+    }
+  ]
+}

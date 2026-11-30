@@ -1,0 +1,9 @@
+{
+  "id": 1,
+  "email": "ouldramdanet@gmail.com",
+  "name": "Tarik Ouldramdane",
+  "role": "owner",
+  "orgId": 1,
+  "passwordHash": "scrypt$4bc73dee81a80146dc17d11c2ff7bfd9$34cac8d734aded1f05624c894cd99477e9f41de598ef1db9675377f027caf82a67eaef04c248ff447bfa9f360b54ab67bd630d5be52b8d83a643fe443be90f14",
+  "updatedAt": "2026-11-27T20:34:27.973Z"
+}

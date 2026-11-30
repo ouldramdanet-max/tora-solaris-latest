@@ -1,0 +1,1112 @@
+{
+  "version": "V344",
+  "mode": "REFERENCE_READ_ONLY_NOT_LOGIN_IDENTITIES",
+  "records": [
+    {
+      "id": "PREVIEW-db6fab27845e86a5",
+      "name": "TESSA MAHIEDDINE",
+      "job": "",
+      "company": "BETOBAG",
+      "site": "À vérifier",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-c2cb164a1cafc5d7",
+      "name": "AMMOUR HACENE",
+      "job": "OPERATEUR CENTRALE",
+      "company": "BETOBAG",
+      "site": "À vérifier",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-849cd3a9c71f8f5d",
+      "name": "LAZELA HAMZA",
+      "job": "OPERATEUR CENTRALE",
+      "company": "BETOBAG",
+      "site": "À vérifier",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-dec20358200276de",
+      "name": "YACINE BOUMAZA",
+      "job": "OPERATEUR CENTRALE",
+      "company": "BETOBAG",
+      "site": "À vérifier",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-3c91c5c59ab5804c",
+      "name": "BOUMAZA YASSINE",
+      "job": "OPERATEUR CENTRALE",
+      "company": "BETOBAG",
+      "site": "À vérifier",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-64b302dc750ae9a1",
+      "name": "OUSERIR ADEL",
+      "job": "OPERATEUR CENTRALE",
+      "company": "BETOBAG",
+      "site": "À vérifier",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-24142b4d00c08489",
+      "name": "DEBBOUCHE YESIN",
+      "job": "CONDUCTEUR D, ENGINS",
+      "company": "BETOBAG",
+      "site": "À vérifier",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-9745170b4454b01d",
+      "name": "BECHAR FATAH",
+      "job": "CONDUCTEUR D, ENGINS",
+      "company": "BETOBAG",
+      "site": "À vérifier",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-6cb8d256847d1b7d",
+      "name": "M'HAMEDI ALI",
+      "job": "CHAUFFEUR MALAXEUR",
+      "company": "BETOBAG",
+      "site": "À vérifier",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-55846cca3bf239b7",
+      "name": "AZAZI SAID",
+      "job": "CHAUFFEUR MALAXEUR",
+      "company": "BETOBAG",
+      "site": "À vérifier",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-68cd910f4978061a",
+      "name": "HADID AREZKI",
+      "job": "CHAUFFEUR MALAXEUR",
+      "company": "BETOBAG",
+      "site": "À vérifier",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-1dc82eec37f421d1",
+      "name": "MEKHACHENE ABDELKRIM",
+      "job": "CHAUFFEUR MALAXEUR",
+      "company": "BETOBAG",
+      "site": "À vérifier",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-05664590540a1e6a",
+      "name": "SADOUKI YOUCEF",
+      "job": "CHAUFFEUR MALAXEUR",
+      "company": "BETOBAG",
+      "site": "À vérifier",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-592bb3c722383695",
+      "name": "RACHEDI DJAMEL",
+      "job": "CHAUFFEUR DE MALAXEUR",
+      "company": "BETOBAG",
+      "site": "Rouiba",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-9aaf1c5450b45a85",
+      "name": "BAHLOUL SAMIR",
+      "job": "CHAUFFEUR MALAXEUR",
+      "company": "BETOBAG",
+      "site": "À vérifier",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-38b0d3b7d0aee29b",
+      "name": "FARIHA AISSA",
+      "job": "CHAUFFEUR MALAXEUR",
+      "company": "BETOBAG",
+      "site": "À vérifier",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-5342d944eb4af2a5",
+      "name": "HADJEB BOUALEM",
+      "job": "CHAUFFEUR MALAXEUR",
+      "company": "BETOBAG",
+      "site": "À vérifier",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-f306cb427e8d02cd",
+      "name": "AISSA YOUCEF",
+      "job": "CHAUFFEUR MALAXEUR",
+      "company": "BETOBAG",
+      "site": "À vérifier",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-3ad688d6a26bb3f3",
+      "name": "KOUIDER ABDELGHANI",
+      "job": "CHAUFFEUR MALAXEUR",
+      "company": "BETOBAG",
+      "site": "À vérifier",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-5893bcdb287778fc",
+      "name": "DJAKNOUN ABDREZAK",
+      "job": "CHAUFFEUR MALAXEUR",
+      "company": "BETOBAG",
+      "site": "À vérifier",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-4061869e3c49c06c",
+      "name": "ZERFA MOHAMED",
+      "job": "CHAUFFEUR MALAXEUR",
+      "company": "BETOBAG",
+      "site": "À vérifier",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-b6655f456e0ef94e",
+      "name": "BOUDRAA ABDELLALI",
+      "job": "CHAUFFEUR MALAXEUR",
+      "company": "BETOBAG",
+      "site": "À vérifier",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-976728442c172341",
+      "name": "OUZERI BOUALEM",
+      "job": "CHAUFFEUR MALAXEUR",
+      "company": "BETOBAG",
+      "site": "À vérifier",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-f2d8f5342ab9e1c7",
+      "name": "BENHAMOU MAAMER",
+      "job": "CHAUFFEUR MALAXEUR",
+      "company": "BETOBAG",
+      "site": "À vérifier",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-a91dd31e7f7be89e",
+      "name": "CHETOUANE ATMANE",
+      "job": "CHAUFFEUR MALAXEUR",
+      "company": "BETOBAG",
+      "site": "À vérifier",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-fa22bebc6b84c4cf",
+      "name": "BOUDHANE RABIA",
+      "job": "CHAUFFEUR MALAXEUR",
+      "company": "BETOBAG",
+      "site": "À vérifier",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-880ee3cf25a55bb2",
+      "name": "KERRACHE MOHAMED",
+      "job": "CHAUFFEUR MALAXEUR",
+      "company": "BETOBAG",
+      "site": "À vérifier",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-5b98bf2ec7ccd393",
+      "name": "ZERFA BRAHIM",
+      "job": "CHAUFFEUR MALAXEUR",
+      "company": "BETOBAG",
+      "site": "À vérifier",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-f5f5fa206d9491ec",
+      "name": "DJEMA ABDELLAH",
+      "job": "CHAUFFEUR MALAXEUR",
+      "company": "BETOBAG",
+      "site": "À vérifier",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-c9e2b4d89cec5337",
+      "name": "LEBIED HOCINE",
+      "job": "CHAUFFEUR MALAXEUR",
+      "company": "BETOBAG",
+      "site": "À vérifier",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-091cb6367720fb3b",
+      "name": "DERF SID ALI",
+      "job": "CHAUFFEUR MALAXEUR",
+      "company": "BETOBAG",
+      "site": "À vérifier",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-fbd2118ae74c18f7",
+      "name": "NACEF MOHAMED",
+      "job": "CHAUFFEUR MALAXEUR",
+      "company": "BETOBAG",
+      "site": "À vérifier",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-d23c140fd8691752",
+      "name": "DARTERKI TAREK",
+      "job": "MANŒUVRE",
+      "company": "BETOBAG",
+      "site": "À vérifier",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-93075fd4fae3fcf9",
+      "name": "AOUINANE AZZEDDINE",
+      "job": "MANŒUVRE",
+      "company": "BETOBAG",
+      "site": "À vérifier",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-678b98f2aa1a297f",
+      "name": "HAICHEUR ILYAS",
+      "job": "MANŒUVRE",
+      "company": "BETOBAG",
+      "site": "À vérifier",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-a3963dca765f151e",
+      "name": "KASRI YOUCEF",
+      "job": "MANŒUVRE",
+      "company": "BETOBAG",
+      "site": "À vérifier",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-ebb613658fec45f8",
+      "name": "AISSIOU DAHMANE",
+      "job": "MANŒUVRE",
+      "company": "BETOBAG",
+      "site": "À vérifier",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-dfe444b4bdb6a1fa",
+      "name": "BECHAR MOURAD",
+      "job": "OPERATEUR POMPE A BETON",
+      "company": "BETOBAG",
+      "site": "À vérifier",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-cf16b7e6787e3cac",
+      "name": "HADDOUCHE HOUSSAM",
+      "job": "OPERATEUR POMPE A BETON",
+      "company": "BETOBAG",
+      "site": "À vérifier",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-771b8350f2c07658",
+      "name": "AOURDACHE SLIMANE",
+      "job": "CORDINATEUR",
+      "company": "BETOBAG",
+      "site": "À vérifier",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-fc1bacd9fe5a3b2d",
+      "name": "BOUIBED KARIM",
+      "job": "",
+      "company": "BETOBAG",
+      "site": "À vérifier",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-f740d1278ac312ee",
+      "name": "KESRI MOHAMED",
+      "job": "MANŒUVRE",
+      "company": "BETOBAG",
+      "site": "À vérifier",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-c9616fb86d3fb38e",
+      "name": "OULD RAMDANE TARIK",
+      "job": "Magasinier et développeur de ce logiciel",
+      "company": "BETOBAG",
+      "site": "Tabainet",
+      "status": "Site confirmé par le collaborateur",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-1f2e092f3c0f95fa",
+      "name": "DJARBOUA MOUNDHER",
+      "job": "AGENT POLYVALENT",
+      "company": "BETOBAG",
+      "site": "À vérifier",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-91acbfe175f764c3",
+      "name": "KEZZOU HAMZA",
+      "job": "AGENT POLYVALENT",
+      "company": "BETOBAG",
+      "site": "À vérifier",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-9985df184e2d93e4",
+      "name": "ZIANE HOUSSEM",
+      "job": "AGENT POLYVALENT",
+      "company": "BETOBAG",
+      "site": "À vérifier",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-19090b2563e213a0",
+      "name": "ALI BENDIB",
+      "job": "AGENT POLYVALENT",
+      "company": "BETOBAG",
+      "site": "À vérifier",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-556f8d047b8c4b4f",
+      "name": "GUEROUCHE SALAH",
+      "job": "AGENT POLYVALENT",
+      "company": "BETOBAG",
+      "site": "À vérifier",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-501818295c754638",
+      "name": "ABAIDIA DJALEL",
+      "job": "AGENT POLYVALENT",
+      "company": "BETOBAG",
+      "site": "À vérifier",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-50995264b9e13d44",
+      "name": "BENRAHMOUN HAROUN",
+      "job": "AGENT POLYVALENT",
+      "company": "BETOBAG",
+      "site": "À vérifier",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-26cd6ab578a9c865",
+      "name": "OUMZARI ABDENASER",
+      "job": "AGENT",
+      "company": "BETOBAG",
+      "site": "À vérifier",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-2b94fb5f17bfad1f",
+      "name": "DJOUDI MASSINISSA",
+      "job": "CUISINIERE",
+      "company": "BETOBAG",
+      "site": "À vérifier",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-d3cdb617fe840d79",
+      "name": "BELHACEL HAMZA",
+      "job": "CUISINIERE",
+      "company": "BETOBAG",
+      "site": "À vérifier",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-38f7bf320cbab431",
+      "name": "BOUCHAFA MOKHTAR",
+      "job": "CUISINIERE",
+      "company": "BETOBAG",
+      "site": "À vérifier",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-dbc8ea89955c19dd",
+      "name": "SILINE MOHAMED TAYEB",
+      "job": "MECANICIEN",
+      "company": "BETOBAG",
+      "site": "À vérifier",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-20bae34ef17f1260",
+      "name": "SEDDEKI KARIM",
+      "job": "MECANICIEN",
+      "company": "BETOBAG",
+      "site": "À vérifier",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-533727784727f9c4",
+      "name": "AISSA BRAHIM",
+      "job": "SOUDDEUR",
+      "company": "BETOBAG",
+      "site": "À vérifier",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-fb2d540535df4e81",
+      "name": "SAIDOUN HAMID",
+      "job": "ELECTRICIEN AUTO",
+      "company": "BETOBAG",
+      "site": "Rouiba",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-3cf51a3d301685dc",
+      "name": "MAMERI HAKIM",
+      "job": "SOUDEUR",
+      "company": "BETOBAG",
+      "site": "Rouiba",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-639bedc2bd0ff13e",
+      "name": "MAMERI SAID",
+      "job": "LAVEUR-GRAISSEUR",
+      "company": "BETOBAG",
+      "site": "À vérifier",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-1ec08b6e364e23eb",
+      "name": "SLAMANI FAYCAL",
+      "job": "CARROSSIER-TOLIER",
+      "company": "BETOBAG",
+      "site": "À vérifier",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-26b914d79d23ec39",
+      "name": "MERZOUG AHMED",
+      "job": "",
+      "company": "BETOBAG",
+      "site": "À vérifier",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-a37b4f8d30ab5351",
+      "name": "HADDOUCHE ABDESLAM",
+      "job": "",
+      "company": "BETOBAG",
+      "site": "À vérifier",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-9c40c956e0640567",
+      "name": "AISSA OMAR",
+      "job": "CHAUFFEUR CITERNE",
+      "company": "BETOBAG",
+      "site": "À vérifier",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-9d01396b6ef1a313",
+      "name": "GAILI MOHAMED",
+      "job": "CHAUFFEUR COCOTE D EAU",
+      "company": "BETOBAG",
+      "site": "À vérifier",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-1ce697f016069663",
+      "name": "BOUDAOUD MOHAMED ALI",
+      "job": "OPERATEUR POMPE A BETON",
+      "company": "BETOBAG",
+      "site": "À vérifier",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-350a7e4363f4b762",
+      "name": "ZERFA MALEK",
+      "job": "CHAUFFEUR MALAXEUR",
+      "company": "BETOBAG",
+      "site": "À vérifier",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-dd5597b4ab000f83",
+      "name": "MANAA",
+      "job": "CHAUFFEUR",
+      "company": "BETOBAG",
+      "site": "À vérifier",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-088f30e3c9cbfdfd",
+      "name": "KARIM OUIBED",
+      "job": "CORDINATEUR",
+      "company": "BETOBAG",
+      "site": "À vérifier",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-0c08fc7f1e325078",
+      "name": "OUALID HAMICHE",
+      "job": "CHAUFFEUR BOUYADIF",
+      "company": "BETOBAG",
+      "site": "À vérifier",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-ba4121340e451509",
+      "name": "YAHIA CHENOUF",
+      "job": "MECANICIEN",
+      "company": "BETOBAG",
+      "site": "À vérifier",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-5dff4c9c0eb9fe91",
+      "name": "HANAFI MOUHAMED",
+      "job": "OPERATEURE POMPE A BETON",
+      "company": "BETOBAG",
+      "site": "À vérifier",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-839e96d20162b8e2",
+      "name": "YACINE MELLAS",
+      "job": "CADRE ADMINISTRATIF",
+      "company": "BETOBAG",
+      "site": "À vérifier",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-670ca9b92f7210e1",
+      "name": "ANIS MEDJEBAR",
+      "job": "MANŒUVRE",
+      "company": "BETOBAG",
+      "site": "À vérifier",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-9fd533c62998f961",
+      "name": "KHALED RAYAN",
+      "job": "",
+      "company": "BETOBAG",
+      "site": "À vérifier",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-ca7c7e98d09dce7a",
+      "name": "AHCENE CHEKAOUI",
+      "job": "RESPONSSABLE CONTABLE",
+      "company": "BETOBAG",
+      "site": "À vérifier",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-e598252e2ca9bce5",
+      "name": "MEHAI SMAIL",
+      "job": "DEMARCHEUR",
+      "company": "BETOBAG",
+      "site": "À vérifier",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-bb77c762d4a4472c",
+      "name": "AKKOUCHE FARID",
+      "job": "OPERATEUR POMPE A BETON",
+      "company": "BETOBAG",
+      "site": "À vérifier",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-a742790984a8e962",
+      "name": "GHARBI BAYA RAOUF",
+      "job": "CENTRALE",
+      "company": "BETOBAG",
+      "site": "Rouiba",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-8c66042b97db630e",
+      "name": "CHOUICHAMOHAMED CHERIF",
+      "job": "CENTRALE",
+      "company": "BETOBAG",
+      "site": "Rouiba",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-d39ee2a61c0cd301",
+      "name": "HANAFI MOHAMED",
+      "job": "OPERATEUR DE POMPE",
+      "company": "BETOBAG",
+      "site": "Rouiba",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-464539ed14a6cf25",
+      "name": "OULD BAHA SOFIANE",
+      "job": "CHAUFFEUR DE MALAXEUR",
+      "company": "BETOBAG",
+      "site": "Rouiba",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-ba39051da3b23595",
+      "name": "GHELOUDJ ADIL",
+      "job": "CHAUFFEUR DE MALAXEUR",
+      "company": "BETOBAG",
+      "site": "Rouiba",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-745b4403283ffc8d",
+      "name": "BOUTALBI YASSINE",
+      "job": "CHAUFFEUR DE MALAXEUR",
+      "company": "BETOBAG",
+      "site": "Rouiba",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-b28b83307da456b9",
+      "name": "BETTAYEB MADANI",
+      "job": "CHAUFFEUR DE MALAXEUR",
+      "company": "BETOBAG",
+      "site": "Rouiba",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-ad5abc3e6ebfb0d7",
+      "name": "GHEZRAOUI ABDELHAKIM",
+      "job": "CHAUFFEUR DE MALAXEUR",
+      "company": "BETOBAG",
+      "site": "Rouiba",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-9b0289e7ca8cd781",
+      "name": "BADJI HAMZA",
+      "job": "CHAUFFEUR DE MALAXEUR",
+      "company": "BETOBAG",
+      "site": "Rouiba",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-ff6b21fca6a124c9",
+      "name": "YAMANI MOHAMED",
+      "job": "CHAUFFEUR DE MALAXEUR",
+      "company": "BETOBAG",
+      "site": "Rouiba",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-b3c15d7189fad867",
+      "name": "BOUDRAA HAMZA",
+      "job": "CHAUFFEUR DE MALAXEUR",
+      "company": "BETOBAG",
+      "site": "Rouiba",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-9033fc7946fa3637",
+      "name": "ZEBAR MISSOUM",
+      "job": "CHAUFFEUR DE MALAXEUR",
+      "company": "BETOBAG",
+      "site": "Rouiba",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-0c189410d05d8ad3",
+      "name": "BOUALLOUT OUALID",
+      "job": "CHAUFFEUR DE MALAXEUR",
+      "company": "BETOBAG",
+      "site": "Rouiba",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-0bbc5c1f759d9818",
+      "name": "BENHAFFAF HAMZA",
+      "job": "OPERATEUR DE CHARGEUR",
+      "company": "BETOBAG",
+      "site": "Rouiba",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-f261753be3da8e80",
+      "name": "QUALI NOUREDDINE",
+      "job": "MANOEUVRE",
+      "company": "BETOBAG",
+      "site": "Rouiba",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-3024242602666b2b",
+      "name": "SOUAHLIA YAZID",
+      "job": "MANOEUVRE",
+      "company": "BETOBAG",
+      "site": "Rouiba",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-f718ab5e3d5c9a4b",
+      "name": "KHARCHI HAITHEM",
+      "job": "MANOEUVRE",
+      "company": "BETOBAG",
+      "site": "Rouiba",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-34cf329ac5c54c43",
+      "name": "AMARA HASSANE",
+      "job": "AGENT POLYVALENT",
+      "company": "BETOBAG",
+      "site": "Rouiba",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-c6860834e0953b20",
+      "name": "BOUKHATEM HOSSEYN",
+      "job": "AGENT POLYVALENT",
+      "company": "BETOBAG",
+      "site": "Rouiba",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-a6ebff70598d0500",
+      "name": "NAAMANE BADREDDINE",
+      "job": "AGENT POLYVALENT",
+      "company": "BETOBAG",
+      "site": "Rouiba",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-3ae23fe8933a3afc",
+      "name": "DOULACHE DJAMEL",
+      "job": "AGENT POLYVALENT",
+      "company": "BETOBAG",
+      "site": "Rouiba",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-c3c42f65ce120f0a",
+      "name": "KASRI AISSA",
+      "job": "AGENT POLYVALENT",
+      "company": "BETOBAG",
+      "site": "Rouiba",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-b8361a596e20bd11",
+      "name": "HAMITECH MOHAND",
+      "job": "CHEF CUISINIER",
+      "company": "BETOBAG",
+      "site": "Rouiba",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-43f7a4807ec11e91",
+      "name": "AGOUNINESSOUK AHMED",
+      "job": "CUISINIER",
+      "company": "BETOBAG",
+      "site": "Rouiba",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-c670df0539d60fa3",
+      "name": "TIKHIZI HAMID",
+      "job": "CUISINIER",
+      "company": "BETOBAG",
+      "site": "Rouiba",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-e0736cd1f346e677",
+      "name": "MAHI SMAIL",
+      "job": "DEMARCHEUR",
+      "company": "BETOBAG",
+      "site": "Rouiba",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-38b1611d66d75507",
+      "name": "SEDDIKI KARIM",
+      "job": "MECANICIEN",
+      "company": "BETOBAG",
+      "site": "Rouiba",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-d4a75045c13365e4",
+      "name": "OULDRAMDANE ABASSE",
+      "job": "CADRE ADMINISTRATIF ET MAGASINIER",
+      "company": "BETOBAG",
+      "site": "Rouiba",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298"
+    },
+    {
+      "id": "PREVIEW-e11d63a36ea7da00",
+      "name": "AÏT MENGUELLET NACER",
+      "job": "MAGASINIER",
+      "company": "BETOBAG",
+      "site": "Tabainet",
+      "status": "À vérifier",
+      "source": "Aperçu RH V298",
+      "last_name": "Aït Menguellet",
+      "first_name": "Nacer",
+      "nom": "Aït Menguellet",
+      "prenom": "Nacer",
+      "correction_note": "Nom corrigé selon confirmation utilisateur : nom=Aït Menguellet, prénom=Nacer."
+    },
+    {
+      "id": "PREVIEW-V320-01",
+      "name": "WALID AMICHE",
+      "job": "Chauffeur de camion cocotte",
+      "company": "BOUYADIF",
+      "site": "À vérifier",
+      "status": "À vérifier",
+      "source": "Informations utilisateur — validation requise",
+      "vehicle": "TRB01"
+    },
+    {
+      "id": "PREVIEW-V320-02",
+      "name": "BELKACEM",
+      "job": "Chauffeur de camion cocotte",
+      "company": "BOUYADIF",
+      "site": "À vérifier",
+      "status": "À vérifier",
+      "source": "Informations utilisateur — validation requise",
+      "vehicle": "TRB03"
+    },
+    {
+      "id": "PREVIEW-V320-03",
+      "name": "DALHOUM OTHMAN",
+      "job": "Chauffeur de camion cocotte",
+      "company": "BOUYADIF",
+      "site": "À vérifier",
+      "status": "À vérifier",
+      "source": "Informations utilisateur — validation requise",
+      "vehicle": "TRB02"
+    },
+    {
+      "id": "PREVIEW-V320-04",
+      "name": "THALANANNA OMAR",
+      "job": "Chauffeur remplaçant",
+      "company": "BOUYADIF",
+      "site": "À vérifier",
+      "status": "À vérifier",
+      "source": "Informations utilisateur — validation requise",
+      "vehicle": "Affectation variable"
+    },
+    {
+      "id": "PREVIEW-V320-05",
+      "name": "MERIAM LOUCIF",
+      "job": "",
+      "company": "BETOBAG",
+      "site": "Rouiba",
+      "status": "À vérifier",
+      "source": "Informations utilisateur — validation requise",
+      "vehicle": ""
+    },
+    {
+      "id": "PREVIEW-V320-06",
+      "name": "KAMAL SASSI",
+      "job": "DFC",
+      "company": "BETOBAG",
+      "site": "Rouiba",
+      "status": "À vérifier",
+      "source": "Informations utilisateur — validation requise",
+      "vehicle": ""
+    },
+    {
+      "id": "PREVIEW-V320-07",
+      "name": "CHEKAOUI AHCENE",
+      "job": "Comptable",
+      "company": "BETOBAG",
+      "site": "Rouiba",
+      "status": "À vérifier",
+      "source": "Informations utilisateur — validation requise",
+      "vehicle": ""
+    },
+    {
+      "id": "PREVIEW-V320-08",
+      "name": "LINDA AMRANE",
+      "job": "",
+      "company": "BETOBAG",
+      "site": "Rouiba",
+      "status": "À vérifier",
+      "source": "Informations utilisateur — validation requise",
+      "vehicle": ""
+    },
+    {
+      "id": "PREVIEW-V320-09",
+      "name": "LILIA AOUIDAD",
+      "job": "",
+      "company": "BETOBAG",
+      "site": "Rouiba",
+      "status": "À vérifier",
+      "source": "Informations utilisateur — validation requise",
+      "vehicle": ""
+    },
+    {
+      "id": "PREVIEW-V320-10",
+      "name": "DAHOUMANE YASSINE",
+      "job": "Ressources humaines",
+      "company": "BETOBAG",
+      "site": "À vérifier",
+      "status": "À vérifier",
+      "source": "Informations utilisateur — validation requise",
+      "vehicle": ""
+    },
+    {
+      "id": "PREVIEW-V320-11",
+      "name": "ABDELLAH AOUIDAD",
+      "job": "Caissier",
+      "company": "BETOBAG",
+      "site": "À vérifier",
+      "status": "À vérifier",
+      "source": "Informations utilisateur — validation requise",
+      "vehicle": ""
+    },
+    {
+      "id": "PREVIEW-USER-FARID-001",
+      "name": "FARID (NOM À CONFIRMER)",
+      "job": "Comptable ? — à confirmer",
+      "company": "BETOBAG",
+      "site": "Tabainet",
+      "status": "À vérifier",
+      "source": "Information utilisateur — identité/fonction à confirmer"
+    },
+    {
+      "id": "PREVIEW-USER-MOHAMMED-001",
+      "name": "MOHAMMED (NOM À CONFIRMER)",
+      "job": "Démarcheur — à confirmer",
+      "company": "BETOBAG",
+      "site": "Tabainet",
+      "status": "À vérifier",
+      "source": "Information utilisateur — identité à confirmer"
+    },
+    {
+      "id": "PREVIEW-USER-DRISSE-001",
+      "name": "DRISSE (NOM À CONFIRMER)",
+      "job": "Responsable — fonction précise à confirmer",
+      "company": "BETOBAG",
+      "site": "Tabainet",
+      "status": "À vérifier",
+      "source": "Information utilisateur — identité/fonction à confirmer"
+    }
+  ],
+  "notes": "Les entrées PREVIEW sont des références non vérifiées; elles ne constituent pas des comptes ni des identités de connexion."
+}

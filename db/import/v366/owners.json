@@ -1,0 +1,15 @@
+{
+  "schema": "tora-owners-reference-v1",
+  "records": [
+    {
+      "id": "owner-betobag-bey-rabeh-declared",
+      "company": "BETOBAG",
+      "display_name": "BEY RABEH",
+      "relation": "Propriétaire déclaré",
+      "verification": "À vérifier",
+      "source": "Information fournie par utilisateur, 2026-11-07",
+      "share_percent": null,
+      "admin_access": false
+    }
+  ]
+}
