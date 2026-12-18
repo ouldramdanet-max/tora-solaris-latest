@@ -4,7 +4,7 @@ import { TRPCError } from "@trpc/server";
 import { z } from "zod";
 import { createRouter, publicQuery } from "../middleware";
 import { protectedQuery } from "../access";
-import { getDb } from "../queries/connection";
+import { getDb, inAccountTransaction } from "../queries/connection";
 import {
   channels,
   employees,
@@ -30,12 +30,6 @@ import { professionalDomainIdFor } from "@contracts/access-control";
 import { INDUSTRIES } from "@contracts/industries";
 import { readWorkspaceState, writeWorkspaceState } from "../workspaces";
 import { isBetobagOrganization, restoreBetobagCatalog } from "../canonical-catalog";
-
-// ARCHITECT_SOVEREIGNTY_GUARD_V1
-const ARCHITECT_EMAIL = "ouldramdanet@gmail.com";
-function isArchitectUser(user: any): boolean {
-  return String(user?.email || "").trim().toLowerCase() === ARCHITECT_EMAIL;
-}
 
 const credentials = z.object({
   email: z.string().trim().email("Adresse e-mail invalide").max(320),
@@ -209,7 +203,8 @@ export const authRouter = createRouter({
       const organizationName = input.workspaceType === "individual"
         ? `Espace personnel · ${input.name}`
         : input.organization!.trim();
-      const result = await getDb().transaction(async tx => {
+      const headers = new Headers();
+      const account = await inAccountTransaction(async tx => {
         const [organization] = await tx
           .insert(organizations)
           .values({
@@ -231,28 +226,33 @@ export const authRouter = createRouter({
             lastLoginAt: new Date(),
           })
           .$returningId();
-        return { organizationId: organization.id, ownerId: owner.id };
-      });
-      if (input.workspaceType === "enterprise") {
-        await seedOrganization(result.organizationId, result.ownerId);
-        if (isBetobagOrganization(organizationName)) {
-          await restoreBetobagCatalog(result.organizationId, result.ownerId);
+        const result = { organizationId: organization.id, ownerId: owner.id };
+        if (input.workspaceType === "enterprise") {
+          await seedOrganization(result.organizationId, result.ownerId);
+          if (isBetobagOrganization(organizationName)) {
+            await restoreBetobagCatalog(result.organizationId, result.ownerId);
+          }
+        } else {
+          // A personal Universal account starts with an empty private container.
+          // No ERP demonstration items or employees are fabricated for the user.
+          await recordEvent({
+            orgId: result.organizationId,
+            userId: result.ownerId,
+            category: "system",
+            action: "UNIVERSAL_ACCOUNT_CREATED",
+            entity: "user",
+            entityId: result.ownerId,
+            message: "Compte TORA Universal individuel créé avec un espace personnel vide.",
+          });
         }
-      } else {
-        // A personal Universal account starts with an empty private container.
-        // No ERP demonstration items or employees are fabricated for the user.
-        await recordEvent({
-          orgId: result.organizationId,
-          userId: result.ownerId,
-          category: "system",
-          action: "UNIVERSAL_ACCOUNT_CREATED",
-          entity: "user",
-          entityId: result.ownerId,
-          message: "Compte TORA Universal individuel créé avec un espace personnel vide.",
-        });
-      }
-      await createSession(result.ownerId, ctx.req, ctx.resHeaders);
-      return getSessionForUser(result.ownerId);
+        const session = await getSessionForUser(owner.id);
+        if (!session) throw new Error("Account could not be loaded");
+        await createSession(owner.id, ctx.req, headers);
+        return session;
+      });
+      const cookie = headers.get("Set-Cookie");
+      if (cookie) ctx.resHeaders.set("Set-Cookie", cookie);
+      return account;
     }),
 
   login: publicQuery.input(credentials).mutation(async ({ ctx, input }) => {
@@ -600,14 +600,7 @@ export const authRouter = createRouter({
     )
     .mutation(async (opts) => {
       const input = opts.input;
-      const sess = opts.session ?? opts.ctx?.session ?? (opts.ctx?.req ? await getSession(opts.ctx.req) : null);
-      const sessionUserId = sess?.id ?? sess?.userId;
-      const sessionOrgId = sess?.orgId ?? sess?.activeOrgId;
-
-      if (!sessionUserId) {
-        throw new TRPCError({ code: "UNAUTHORIZED", message: "Session invalide." });
-      }
-
+      const { id: sessionUserId, orgId: sessionOrgId } = await requireAuth(opts.ctx.req);
       if (input.currentPassword === input.newPassword) {
         throw new TRPCError({
           code: "BAD_REQUEST",

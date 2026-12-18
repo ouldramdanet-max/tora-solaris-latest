@@ -1,4 +1,3 @@
-import React from "react";
 ﻿import {
   useEffect,
   useMemo,
@@ -52,6 +51,7 @@ import "./Gateway.css";
 
 type LocalizedText = [string, string, string, string];
 type GatewayEntry = {
+  sublabel?: string;
   title: LocalizedText;
   description: LocalizedText;
   icon: LucideIcon;
@@ -362,7 +362,7 @@ type GatewayProps = {
 
 // The same blue interface serves visitors and authenticated Universal accounts.
 
-function ToraSloganBanner() {
+export function ToraSloganBanner() {
   return (
     <div
       style={{
@@ -622,12 +622,22 @@ export default function Gateway({ session, navigate }: GatewayProps = {}) {
         "Aqeddac ur yettwakcam ara. Senqed tuqqna-ik u ɛreḍ tikelt-nniḍen.",
       );
     }
-    return t(
-      "تعذر إكمال العملية لأن خدمة البيانات غير جاهزة. أعد المحاولة بعد تهيئة قاعدة البيانات؛ لن تظهر تفاصيل الخادم هنا.",
-      "Impossible de terminer l’opération car le service de données n’est pas prêt. Réessayez après l’initialisation de la base ; les détails du serveur ne sont pas affichés ici.",
-      "The operation could not complete because the data service is not ready. Retry after database initialization; server details are never shown here.",
-      "Ur yezmir ara ad yemmed axdim acku ameẓlu n yisefka ur yettwajemmal ara. Ɛreḍ tikelt-nniḍen deffir tajemmallt n taffa n yisefka.",
-    );
+    if (mutation.error?.data?.code === "BAD_REQUEST") {
+      return t("تحقّق من الحقول والبريد وطول كلمة المرور (8 إلى 128 حرفًا).",
+        "Vérifiez les champs, l’adresse e-mail et le mot de passe (8 à 128 caractères).",
+        "Check the fields, email and password (8–128 characters).",
+        "Senqed urtiyen, imayl d wawal uffir (8–128).");
+    }
+    if (message === "DB_CONNECTION") {
+      return t("تعذّر الاتصال بقاعدة البيانات. أعد المحاولة بعد قليل.",
+        "Connexion à la base indisponible. Réessayez dans un instant.",
+        "Database unavailable. Try again shortly.", "Aqqen ɣer taffa n yisefka ur yeddi ara. Ɛreḍ tikelt-nniḍen.");
+    }
+    const code = ["DB_SCHEMA", "DB_CONFIG"].includes(message) ? message : "SERVER_ERROR";
+    return t("تعذّر إكمال العملية. أرسل هذا الرمز لمسؤول الموقع",
+      "Opération impossible. Transmettez ce code à l’administrateur",
+      "Operation failed. Please send this code to the administrator",
+      "Axeddim ur yeddi ara. Azen tangalt i unedbal") + " (" + code + ")";
   }
 
   function renderEntries(entries: GatewayEntry[], className = "") {

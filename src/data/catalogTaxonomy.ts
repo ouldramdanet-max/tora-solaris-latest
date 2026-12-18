@@ -1,4 +1,3 @@
-import React from "react";
 export type CatalogCategory = { code: string; name: string };
 export type CatalogSubfamily = CatalogCategory & { categories: CatalogCategory[] };
 export type CatalogFamily = CatalogCategory & { subfamilies: CatalogSubfamily[] };
@@ -111,6 +110,7 @@ export const CATALOG_TAXONOMY: CatalogFamily[] = [
             "name": "Silent-blocs & supports"
           },
           {
+            "code": "A010404",
             "name": "Bras, triangles, bielles & barres"
           },
           {
@@ -626,6 +626,7 @@ export const CATALOG_TAXONOMY: CatalogFamily[] = [
             "name": "Tuyaux & flexibles plomberie"
           },
           {
+            "code": "A070404",
             "name": "Sanitaires & chauffe-eau"
           },
           {

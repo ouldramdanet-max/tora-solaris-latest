@@ -1,3 +1,4 @@
+import { dbFailure } from "./lib/db-failure";
 import { initTRPC } from "@trpc/server";
 import superjson from "superjson";
 import type { TrpcContext } from "./context";
@@ -15,12 +16,9 @@ const t = initTRPC.context<TrpcContext>().create({
   // and logging those would drown the file.
   errorFormatter({ shape, error }) {
     if (error.code === "INTERNAL_SERVER_ERROR") {
-      log.error("trpc procedure failed", {
-        path: shape.data?.path,
-        code: error.code,
-        error: error.message,
-        stack: error.stack,
-      });
+      const failure = dbFailure(error);
+      log.error("trpc procedure failed", { path: shape.data.path, ...failure });
+      return { ...shape, message: failure.kind, data: { ...shape.data, stack: undefined } };
     }
     return shape;
   },

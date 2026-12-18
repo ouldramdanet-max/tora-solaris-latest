@@ -1,4 +1,3 @@
-import React from "react";
 import { useMemo, useState } from "react";
 import { ArrowUpRight, CheckCircle2, ChefHat, CircleAlert, ClipboardCheck, PackageOpen, ShieldCheck, ShoppingBasket, Users, Utensils } from "lucide-react";
 import { trpc } from "@/providers/trpc";

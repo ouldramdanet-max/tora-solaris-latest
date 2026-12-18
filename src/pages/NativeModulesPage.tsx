@@ -1,4 +1,3 @@
-import React from "react";
 import { useMemo, useState } from "react";
 import { BookOpen, FilePlus2, MapPinned, Printer, Satellite, Search, ShieldCheck } from "lucide-react";
 import { MODULES } from "@contracts/modules";

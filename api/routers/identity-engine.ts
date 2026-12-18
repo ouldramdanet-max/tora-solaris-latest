@@ -10,7 +10,6 @@ import {
   employees,
   organizations,
   userMemberships,
-  users,
 } from "@db/schema";
 import { requireAdmin, requireAuth } from "../local-auth";
 import { recordEvent } from "../audit";

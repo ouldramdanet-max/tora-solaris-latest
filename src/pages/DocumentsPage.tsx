@@ -1,4 +1,3 @@
-import React from "react";
 import { useEffect, useMemo, useState, type FormEvent } from "react";
 import { TORA_PRINT_CREDIT } from "@contracts/brand";
 import {

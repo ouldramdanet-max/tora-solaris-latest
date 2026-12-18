@@ -44,7 +44,7 @@ function resolveCultureLang(): "fr" | "ar" | "en" | "kab" {
   }
 }
 
-function ToraAmazighWorldPage() {
+export function ToraAmazighWorldPage() {
   const [lang, setLang] = React.useState<"fr" | "ar" | "en" | "kab">(resolveCultureLang);
   const [selected, setSelected] = React.useState<string>("tamusni");
 
@@ -580,7 +580,7 @@ function ToraAmazighWorldPage() {
       return v.startsWith('ar') ? 'ar' : 'fr';
     } catch { return 'fr'; }
   };
-  const copyText = (txt) => {
+  const copyText = (txt: string) => {
     if (!txt) return;
     if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt).catch(() => {});
     const ta = document.createElement('textarea');
@@ -614,7 +614,7 @@ function ToraAmazighWorldPage() {
     if (!card) {
       card = document.createElement('button');
       card.id = 'tora-solaris-planet-card';
-      card.type = 'button';
+      card.setAttribute('type', 'button');
       card.addEventListener('click', (e) => { e.preventDefault(); e.stopPropagation(); open = !open; draw(); });
     }
     const hVal = sRect && sRect.height > 75 ? Math.round(sRect.height) + 'px' : '128px';
@@ -631,7 +631,7 @@ function ToraAmazighWorldPage() {
     m.dir = rtl ? 'rtl' : 'ltr';
     m.style.cssText = 'position:fixed;inset:0;z-index:99999;background:rgba(4,8,18,0.82);overflow-y:auto;padding:1.25rem;display:flex;align-items:flex-start;justify-content:center;font-family:system-ui,-apple-system,sans-serif;';
     const tabs = d.w.map((x, i) => '<button type="button" data-sw="' + i + '" style="cursor:pointer;padding:0.48rem 0.68rem;border-radius:10px;border:' + (i===idx?'1px solid #38bdf8':'1px solid rgba(125,211,252,0.25)') + ';background:' + (i===idx?'rgba(56,189,248,0.22)':'rgba(15,23,42,0.85)') + ';color:' + (i===idx?'#e0f2fe':'#cbd5e1') + ';font-size:0.74rem;font-weight:700;text-align:' + (rtl?'right':'left') + ';">' + x[0] + ' · ' + x[1] + '</button>').join('');
-    const lis = cur[3].map((t) => '<li style="padding:0.2rem 0;color:#e2e8f0;font-size:0.79rem;">' + t + '</li>').join('');
+    const lis = (Array.isArray(cur[3]) ? cur[3] : [cur[3]]).map((t) => '<li style="padding:0.2rem 0;color:#e2e8f0;font-size:0.79rem;">' + t + '</li>').join('');
     const copyLabel = copied ? d.copied : d.copy;
     m.innerHTML = '<div style="width:100%;max-width:960px;margin:auto;padding:1.05rem 1.2rem;border-radius:16px;border:1px solid rgba(125,211,252,0.45);background:radial-gradient(circle at 50% 0%,rgba(56,189,248,0.16),rgba(10,18,36,0.97) 58%);color:#f8fafc;display:grid;gap:0.8rem;"><div style="display:flex;justify-content:space-between;align-items:flex-start;gap:0.75rem;flex-wrap:wrap;"><div style="display:grid;gap:0.25rem;"><div style="display:flex;align-items:center;gap:0.5rem;flex-wrap:wrap;">' + SUN + '<span style="font-size:0.98rem;font-weight:700;color:#f8fafc;user-select:text;cursor:text;">' + d.title + '</span><button type="button" id="tora-solaris-copy-btn" style="padding:0.2rem 0.55rem;border-radius:6px;border:1px solid rgba(125,211,252,0.45);background:rgba(56,189,248,0.16);color:#e0f2fe;cursor:pointer;font-size:0.7rem;font-weight:700;">' + copyLabel + '</button></div><div style="font-size:0.77rem;color:#cbd5e1;">' + d.desc + '</div></div><button type="button" id="tora-solaris-modal-close" style="padding:0.3rem 0.7rem;border-radius:8px;border:1px solid rgba(125,211,252,0.45);background:#1e293b;color:#e0f2fe;cursor:pointer;font-size:0.75rem;font-weight:700;">' + d.close + '</button></div><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(175px,1fr));gap:0.5rem;">' + tabs + '</div><div style="padding:0.85rem 1rem;border-radius:12px;border:1px solid rgba(125,211,252,0.24);background:rgba(6,11,22,0.78);display:grid;gap:0.35rem;"><div style="font-size:0.88rem;font-weight:700;color:#7dd3fc;">' + cur[0] + ' · ' + cur[1] + '</div><div style="font-size:0.8rem;color:#f8fafc;">' + cur[2] + '</div><ul style="margin:0.2rem 0 0;padding-inline-start:1.2rem;">' + lis + '</ul></div></div>';
     const cp = m.querySelector('#tora-solaris-copy-btn');
@@ -653,7 +653,7 @@ function ToraAmazighWorldPage() {
     const card = document.getElementById('tora-solaris-planet-card');
     if (!card) return;
     card.style.background = 'linear-gradient(145deg, rgba(29,78,216,0.34), rgba(15,23,42,0.78))';
-    let layer = card.querySelector('[data-solaris-cosmic-layer]');
+    let layer = card.querySelector<HTMLElement>('[data-solaris-cosmic-layer]');
     if (!layer) {
       layer = document.createElement('div');
       layer.setAttribute('data-solaris-cosmic-layer', '1');

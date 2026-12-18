@@ -1,4 +1,3 @@
-import React from "react";
 import { useEffect, useRef, useState } from "react";
 import { ArrowLeft, ShieldCheck } from "lucide-react";
 import type { Session, ViewState } from "@contracts/session";
@@ -226,7 +225,7 @@ function Workspace({ session }: { session: Session }) {
         content = known ? <GenericModulePage target={current.target} /> : (
           <div className="empty-state page-not-found">
             <Brand />
-            <h1>((typeof window !== "undefined" && (window.location.hash.includes("amazigh") || window.location.pathname.includes("amazigh"))) ? <ToraAmazighWorldPage /> : 404)</h1>
+            <h1>404</h1>
             <p>{t("هذه الوحدة غير موجودة في مساحة العمل.", "Ce module n’existe pas dans l’espace de travail.")}</p>
             <button className="primary-button" onClick={() => navigate({ kind: "native", target: "dashboard" })}>
               <ArrowLeft size={16} />

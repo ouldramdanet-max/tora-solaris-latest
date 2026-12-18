@@ -487,7 +487,7 @@ export function SettingsPage({ session }: { session: Session }) {
 }
 
 
-function AmazighCivilizationsWorld() {
+export function AmazighCivilizationsWorld() {
   const portals = [
     {
       id: "tamusni",
@@ -519,7 +519,7 @@ function AmazighCivilizationsWorld() {
     }
   ];
 
-  const [selected, setSelected] = React.useState(null);
+  const [selected, setSelected] = React.useState<(typeof portals)[number] | null>(null);
 
   return (
     <div style={{ minHeight: "78vh", padding: "1.5rem", color: "#f8fafc", display: "grid", gap: "1.25rem", alignContent: "start" }}>
@@ -605,7 +605,7 @@ function readActivePortalLang(): "fr" | "ar" | "en" | "kab" {
   }
 }
 
-function ToraAmazighWorldPage() {
+export function ToraAmazighWorldPage() {
   const [lang, setLang] = React.useState<"fr" | "ar" | "en" | "kab">(readActivePortalLang);
   const [activePillar, setActivePillar] = React.useState<string>("tamusni");
 

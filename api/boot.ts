@@ -127,6 +127,9 @@ app.onError((err, c) => {
 export default app;
 
 if (env.isProduction) {
+  const { initializeIfRequested, checkAccountSchema } = await import("./lib/initialize");
+  await initializeIfRequested(env.databaseUrl);
+  await checkAccountSchema(env.databaseUrl);
   const { serve } = await import("@hono/node-server");
   const { serveStaticFiles } = await import("./lib/vite");
   serveStaticFiles(app);

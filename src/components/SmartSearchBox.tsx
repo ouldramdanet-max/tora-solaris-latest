@@ -1,4 +1,3 @@
-import React from "react";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Search, Sparkles } from "lucide-react";
 import { trpc } from "@/providers/trpc";
