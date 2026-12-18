@@ -36,6 +36,7 @@ export async function initializeIfRequested(url: string) {
 // Read metadata only. Never log user rows, the URL, or raw driver exceptions.
 export async function checkAccountSchema(url: string) {
   if (process.env.TORA_CHECK_DB !== "1") return;
+  let step = "CONNECT";
   try {
     if (!/^mysql:\/\//i.test(url)) {
       console.error("TORA_CHECK", "DB_URL_INVALID");
@@ -43,6 +44,7 @@ export async function checkAccountSchema(url: string) {
     }
     const connection = await mysql.createConnection(url);
     try {
+      step = "COLUMNS";
       const [rows] = await connection.query<mysql.RowDataPacket[]>(
         "SELECT TABLE_NAME AS tbl, COLUMN_NAME AS col FROM information_schema.COLUMNS WHERE TABLE_SCHEMA = DATABASE()");
       const found = new Set(rows.map(row => row.tbl + "." + row.col));
@@ -63,6 +65,6 @@ export async function checkAccountSchema(url: string) {
       await connection.end();
     }
   } catch (error) {
-    console.error("TORA_CHECK", dbFailure(error));
+    const e = error as {code?:string, errno?:number}; console.error("TORA_CHECK", step, /^[A-Z_][A-Z_0-9]{1,60}$/.test(e?.code ?? "") ? e.code : "UNKNOWN", Number.isInteger(e?.errno) ? e.errno : 0);
   }
 }
